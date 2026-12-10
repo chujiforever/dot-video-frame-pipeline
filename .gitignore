@@ -1,0 +1,6 @@
+runs/
+__pycache__/
+*.jpg
+*.png
+*.mp4
+*.log
